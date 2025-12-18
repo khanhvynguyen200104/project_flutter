@@ -1,0 +1,33 @@
+name: hello_web
+description: "A new Flutter project."
+publish_to: 'none'
+
+version: 1.0.0+1
+
+environment:
+  sdk: ^3.9.2
+
+dependencies:
+  image_picker: ^1.0.7
+  flutter:
+    sdk: flutter
+  cupertino_icons: ^1.0.8
+  http: ^1.2.0        # Dùng để gọi API
+  url_launcher: ^6.2.5 # Dùng để mở link trình duyệt
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^5.0.0
+  dio: ^5.9.0
+
+flutter:
+  uses-material-design: true
+
+  # 👇 Thêm phần assets để Flutter nhận diện hình ảnh của bạn
+  assets:
+    - assets/picture1.png
+    - assets/picture2.png
+    - assets/picture3.png
+    - assets/picture4.png
+    - assets/logo_husc.png
